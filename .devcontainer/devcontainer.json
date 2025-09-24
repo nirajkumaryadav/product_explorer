@@ -1,0 +1,17 @@
+{
+  "name": "Lawtech Fullstack Codespace",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "backend",
+  "workspaceFolder": "/workspace",
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-azuretools.vscode-docker",
+    "prisma.prisma",
+    "bradlc.vscode-tailwindcss"
+  ],
+  "postCreateCommand": "npm install -g pnpm && pnpm install --frozen-lockfile"
+}
